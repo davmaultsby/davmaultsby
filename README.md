@@ -9,8 +9,8 @@ I build by directing AI coding agents (Claude Code) and testing what they produc
 **[support-triage-agent](https://github.com/davmaultsby/support-triage-agent)** | Go, Claude, GraphQL, Postgres<br>
 A customer-support agent with its safety rules in code: tools see only the sender's own orders, refunds are drafts a person approves, and customer text is fenced against prompt injection. A 50-ticket eval keeps Claude Opus 5.5 (96%, zero safety violations) and retires a local 4B model that also scored 96% but followed two injected refund requests.
 
-**[Inkbound](https://inkbound.chat)** | React, Supabase, Claude | live<br>
-An AI roleplay web app where characters stay consistent and remember events across long sessions. Users choose the Claude model for each chat, and every model call goes through an authenticated server-side proxy.
+**Inkbound** | React, Supabase, Claude | retired December 2026<br>
+An AI roleplay web app where characters stayed consistent and remembered events across long sessions. Users chose the Claude model for each chat, and every model call went through an authenticated server-side proxy. It ran as a live open beta, then was retired once the test had done its job.
 
 #### Also building (private for now)
 
